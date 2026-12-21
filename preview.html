@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Nguyen Thanh Binh (@peaceful-fptu-k16) — GitHub Profile Preview</title>
+  <style>
+    :root {
+      --page-bg: #010409;
+      --canvas-bg: #0d1117;
+      --border: #30363d;
+      --text: #e6edf3;
+      --muted: #8b949e;
+      --btn-bg: #161b22;
+      --accent: #39d353;
+    }
+    html[data-theme="light"] {
+      --page-bg: #f6f8fa;
+      --canvas-bg: #ffffff;
+      --border: #d0d7de;
+      --text: #1f2328;
+      --muted: #57606a;
+      --btn-bg: #f6f8fa;
+      --accent: #1a7f37;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 28px 20px 64px;
+      background: var(--page-bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      transition: background 0.2s ease, color 0.2s ease;
+    }
+    .topbar {
+      max-width: 960px;
+      margin: 0 auto 18px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 10px 16px;
+      background: var(--canvas-bg);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+    }
+    .topbar .title {
+      font-size: 13px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      color: var(--muted);
+    }
+    .topbar .title strong { color: var(--text); }
+    .toggle-group { display: flex; gap: 8px; }
+    .btn {
+      cursor: pointer;
+      border: 1px solid var(--border);
+      background: var(--btn-bg);
+      color: var(--text);
+      padding: 6px 14px;
+      border-radius: 8px;
+      font-size: 13px;
+      font-weight: 600;
+    }
+    .btn.active {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+    .readme-box {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 24px;
+      background: var(--canvas-bg);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .row {
+      display: flex;
+      flex-wrap: nowrap;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .row img, .row a { display: block; }
+    .full { width: 100%; height: auto; }
+    .half { width: calc(50% - 6px); }
+    .half img { width: 100%; height: auto; }
+    .quarter { width: calc(25% - 9px); }
+    .quarter img { width: 100%; height: auto; }
+  </style>
+</head>
+<body>
+  <div class="topbar">
+    <div class="title"><strong>peaceful-fptu-k16</strong> / README.md · GitHub Emerald Preview</div>
+    <div class="toggle-group">
+      <button id="btn-dark" class="btn active" type="button" onclick="setTheme('dark')">Dark Mode</button>
+      <button id="btn-light" class="btn" type="button" onclick="setTheme('light')">Light Mode</button>
+    </div>
+  </div>
+  <main class="readme-box">
+    <img class="full card" data-card="header" alt="Header" />
+    <img class="full card" data-card="about" alt="About" />
+    <img class="full card" data-card="stack" alt="Stack" />
+    <div class="row">
+      <div class="half"><img class="card" data-card="stats" alt="Stats" /></div>
+      <div class="half"><img class="card" data-card="languages" alt="Languages" /></div>
+    </div>
+    <img class="full card" data-card="streak" alt="Streak" />
+    <img class="full card" data-card="projects-header" alt="Projects" />
+    <div class="row">
+      <a class="half" href="https://github.com/peaceful-fptu-k16/urbandrain-edge" target="_blank" rel="noreferrer"><img class="card" data-card="project-1" alt="urbandrain-edge" /></a>
+      <a class="half" href="https://github.com/peaceful-fptu-k16/viettubelens" target="_blank" rel="noreferrer"><img class="card" data-card="project-2" alt="viettubelens" /></a>
+    </div>
+    <div class="row">
+      <a class="half" href="https://github.com/peaceful-fptu-k16/SummitQuizArena" target="_blank" rel="noreferrer"><img class="card" data-card="project-3" alt="SummitQuizArena" /></a>
+      <a class="half" href="https://github.com/peaceful-fptu-k16/PyMutRoute" target="_blank" rel="noreferrer"><img class="card" data-card="project-4" alt="PyMutRoute" /></a>
+    </div>
+    <div class="row">
+      <a class="quarter" href="https://github.com/peaceful-fptu-k16" target="_blank" rel="noreferrer"><img class="card" data-card="link-1" alt="GitHub" /></a>
+      <a class="quarter" href="https://www.facebook.com/thanhbinhfptu/" target="_blank" rel="noreferrer"><img class="card" data-card="link-2" alt="Facebook" /></a>
+      <a class="quarter" href="mailto:thanhbinhdxdx@gmail.com" target="_blank" rel="noreferrer"><img class="card" data-card="link-3" alt="Email" /></a>
+      <a class="quarter" href="https://github.com/peaceful-fptu-k16/urbandrain-edge" target="_blank" rel="noreferrer"><img class="card" data-card="link-4" alt="RIVF Paper" /></a>
+    </div>
+    <img class="full card" data-card="footer" alt="Footer" />
+  </main>
+  <script>
+    function setTheme(theme) {
+      document.documentElement.setAttribute('data-theme', theme);
+      document.getElementById('btn-dark').classList.toggle('active', theme === 'dark');
+      document.getElementById('btn-light').classList.toggle('active', theme === 'light');
+      document.querySelectorAll('img.card').forEach((img) => {
+        const name = img.getAttribute('data-card');
+        img.src = './profile/cards/' + name + '-' + theme + '.svg';
+      });
+    }
+    const initial = new URLSearchParams(window.location.search).get('theme') === 'light' ? 'light' : 'dark';
+    setTheme(initial);
+  </script>
+</body>
+</html>

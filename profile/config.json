@@ -1,0 +1,143 @@
+{
+  "githubUsername": "peaceful-fptu-k16",
+  "displayName": "Nguyen Thanh Binh",
+  "shortName": "PEACEFUL",
+  "role": "Backend & AI Application Developer",
+  "location": "Hanoi, Vietnam · Meta Vision · FSB MSE · FPTU",
+  "theme": "github-emerald",
+  "avatar": {
+    "mode": "image",
+    "monogram": "TB",
+    "imagePath": "profile/avatar.png",
+    "fallbackImagePath": "profile/avatar.jpg",
+    "crop": "center"
+  },
+  "excludeLanguages": ["TeX", "Makefile", "Shell", "Dockerfile"],
+  "palettes": {
+    "github-emerald": {
+      "dark": {
+        "bg": "#0D1117",
+        "surface": "#131A22",
+        "border": "#21262D",
+        "text": "#F0F6FC",
+        "muted": "#8B949E",
+        "subtle": "#6E7681",
+        "accent": "#39D353",
+        "accentSoft": "#26A641",
+        "shades": ["#161B22", "#0E4429", "#006D32", "#26A641", "#39D353"],
+        "avatarShades": ["#161B22", "#0B2E1B", "#0E4429", "#006D32", "#1B8A3B", "#26A641", "#4AE168"],
+        "langPalette": ["#39D353", "#26A641", "#006D32", "#58A6FF", "#D29922", "#484F58"]
+      },
+      "light": {
+        "bg": "#F6F8FA",
+        "surface": "#FFFFFF",
+        "border": "#D0D7DE",
+        "text": "#1F2328",
+        "muted": "#57606A",
+        "subtle": "#6E7781",
+        "accent": "#1A7F37",
+        "accentSoft": "#2DA44E",
+        "shades": ["#EBEDF0", "#9BE9A8", "#40C463", "#30A14E", "#216E39"],
+        "avatarShades": ["#EBEDF0", "#D3F5D9", "#9BE9A8", "#5AD274", "#30A14E", "#216E39", "#0F3D1E"],
+        "langPalette": ["#216E39", "#30A14E", "#40C463", "#0969DA", "#BF8700", "#8C959F"]
+      }
+    }
+  },
+  "about": [
+    {
+      "date": "2026",
+      "ref": "HEAD -> main",
+      "message": "paper: RIVF 2026 accepted — URBANDRAIN-EDGE dual-sensor Edge AIoT flood warning"
+    },
+    {
+      "date": "2024-now",
+      "message": "work: Junior Dev @ Meta Vision — FastAPI, Angular, Azure & Wear OS products"
+    },
+    {
+      "date": "2025-now",
+      "message": "study: MSE @ FPT School of Business & Technology · B.Sc. SE @ FPT University"
+    },
+    {
+      "date": "2023",
+      "message": "prev: .NET Dev @ Novaon Tech — ASP.NET Core MVC, Entity Framework & SQL Server"
+    }
+  ],
+  "stack": [
+    { "name": "Python", "slug": "python" },
+    { "name": "FastAPI", "slug": "fastapi" },
+    { "name": ".NET", "slug": "dotnet" },
+    { "name": "TypeScript", "slug": "typescript" },
+    { "name": "Angular", "slug": "angular" },
+    { "name": "React", "slug": "react" },
+    { "name": "Next.js", "slug": "nextdotjs" },
+    { "name": "PyTorch", "slug": "pytorch" },
+    { "name": "ONNX", "slug": "onnx" },
+    { "name": "OpenCV", "slug": "opencv" },
+    { "name": "Docker", "slug": "docker" },
+    { "name": "Airflow", "slug": "apacheairflow" },
+    { "name": "MLflow", "slug": "mlflow" },
+    { "name": "PostgreSQL", "slug": "postgresql" },
+    { "name": "Grafana", "slug": "grafana" },
+    { "name": "Firebase", "slug": "firebase" }
+  ],
+  "projects": [
+    {
+      "name": "urbandrain-edge",
+      "url": "https://github.com/peaceful-fptu-k16/urbandrain-edge",
+      "description": "RIVF 2026 accepted dual-sensor ESP32 + Raspberry Pi Edge AIoT urban flood warning system.",
+      "tags": ["RIVF 2026", "Edge AIoT", "FastAPI"],
+      "language": "Python",
+      "langColor": "#3572A5"
+    },
+    {
+      "name": "viettubelens",
+      "url": "https://github.com/peaceful-fptu-k16/viettubelens",
+      "description": "Evidence-first Chrome MV3 extension for Vietnamese YouTube comment intelligence with ONNX.",
+      "tags": ["ViSoBERT", "ONNX", "FastAPI"],
+      "language": "Python",
+      "langColor": "#3572A5"
+    },
+    {
+      "name": "SummitQuizArena",
+      "url": "https://github.com/peaceful-fptu-k16/SummitQuizArena",
+      "description": "Realtime classroom quiz-show synchronizing Admin, Stage Display & Player screens via Socket.IO.",
+      "tags": ["Next.js", "Socket.IO", "Realtime"],
+      "language": "TypeScript",
+      "langColor": "#3178C6"
+    },
+    {
+      "name": "PyMutRoute",
+      "url": "https://github.com/peaceful-fptu-k16/PyMutRoute",
+      "description": "Cost-aware multi-file Python unit test generation via call-graph slicing & cascaded SLM-LLM.",
+      "tags": ["LLM", "AST", "Mutation"],
+      "language": "Python",
+      "langColor": "#3572A5"
+    }
+  ],
+  "links": [
+    {
+      "label": "GitHub",
+      "handle": "@peaceful-fptu-k16",
+      "url": "https://github.com/peaceful-fptu-k16",
+      "slug": "github"
+    },
+    {
+      "label": "Facebook",
+      "handle": "thanhbinhfptu",
+      "url": "https://www.facebook.com/thanhbinhfptu/",
+      "slug": "facebook"
+    },
+    {
+      "label": "Email",
+      "handle": "thanhbinhdxdx@gmail.com",
+      "url": "mailto:thanhbinhdxdx@gmail.com",
+      "slug": "gmail"
+    },
+    {
+      "label": "RIVF Paper",
+      "handle": "urbandrain-edge",
+      "url": "https://github.com/peaceful-fptu-k16/urbandrain-edge",
+      "slug": "readthedocs"
+    }
+  ]
+}
